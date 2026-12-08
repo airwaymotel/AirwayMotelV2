@@ -1764,14 +1764,7 @@ const STEPS = [
                 </div>
                 <div>
                   <Label className="mb-1.5 block">Check-out Time</Label>
-                  <Select value={checkOutTime} onValueChange={setCheckOutTime}>
-                    <SelectTrigger><SelectValue /></SelectTrigger>
-                    <SelectContent>
-                      {['10:00 AM', '11:00 AM', '12:00 PM'].map((t) => (
-                        <SelectItem key={t} value={t}>{t}</SelectItem>
-                      ))}
-                    </SelectContent>
-                  </Select>
+                  <TimePicker value={checkOutTime} onChange={setCheckOutTime} />
                 </div>
               </div>
             </CardContent>
