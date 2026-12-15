@@ -95,7 +95,7 @@ export default function Rooms() {
     }
     if (searchQuery && !room.roomNumber.includes(searchQuery)) return false;
     return true;
-  });
+  }).sort((a, b) => a.roomNumber.localeCompare(b.roomNumber, undefined, { numeric: true }));
 
   const getActiveStayForRoom = (roomId: string) => {
     const stay = stays.find((s) => s.roomId === roomId && s.status === 'active');
